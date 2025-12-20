@@ -119,6 +119,10 @@ Module.register("MMM-CopyMeThat", {
    * @param {string} tabId - The ID of the tab to switch to
    */
   switchTab(tabId) {
+    const tabExists = Array.isArray(this.config.tabs) && this.config.tabs.some((tab) => tab.id === tabId)
+    if (!tabExists) {
+      return
+    }
     this.activeTab = tabId
     this.updateDom()
   },
