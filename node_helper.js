@@ -1,5 +1,5 @@
-const NodeHelper = require("node_helper")
-const QRCode = require("qrcode")
+const NodeHelper = require("node_helper");
+const QRCode = require("qrcode");
 
 module.exports = NodeHelper.create({
 
