@@ -86,7 +86,7 @@ Module.register("MMM-CopyMeThat", {
       iframe.style.border = "none"
       iframe.style.borderRadius = "8px"
       // Add security attributes for iframe
-      iframe.setAttribute("sandbox", "allow-same-origin allow-scripts allow-forms")
+      iframe.setAttribute("sandbox", "allow-scripts allow-forms")
       iframe.setAttribute("referrerpolicy", "no-referrer")
       contentContainer.appendChild(iframe)
 
