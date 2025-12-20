@@ -92,7 +92,7 @@ Option|Possible values|Default|Description
 
 Notification|Payload|Description
 ------|------|----------
-`COPYMETHAT_SWITCH_TAB`|`meal_plan`, `shopping_list`, or `recipes`|Switch to a different tab programmatically
+`COPYMETHAT_SWITCH_TAB`|String tab ID such as `meal_plan`, `shopping_list`, or `recipes`|Switch to a different tab programmatically
 
 ### Example notification
 
